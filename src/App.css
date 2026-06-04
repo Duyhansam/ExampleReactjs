@@ -1,0 +1,174 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #2a004f, #0d001a);
+  color: white;
+  text-align: center;
+}
+
+/* SECTION */
+#core-concepts {
+  margin: 40px auto;
+  padding: 30px;
+  width: 85%;
+  background: rgba(20, 0, 40, 0.8);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 0, 255, 0.2);
+}
+
+#core-concepts h2 {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+}
+
+/* GRID */
+#core-concepts ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+#core-concepts li {
+  background: transparent;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: none;
+  transition: 0.3s;
+  border: 2px solid transparent;
+}
+
+#core-concepts li:hover {
+  transform: translateY(-10px);
+  border: 2px solid #ff00ff;
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.7);
+}
+
+/* IMAGE */
+li img {
+  width: 70px;
+  margin-bottom: 15px;
+  filter: none;
+}
+
+/* TITLE */
+li h2 {
+  margin-bottom: 10px;
+  color: #00ffcc;
+}
+
+/* TEXT */
+li p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  #core-concepts ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  #core-concepts {
+    width: 95%;
+    padding: 20px;
+  }
+
+  #core-concepts ul {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  #core-concepts li {
+    padding: 25px 15px;
+  }
+
+  #core-concepts h2 {
+    font-size: 1.5rem;
+  }
+
+  li h2 {
+    font-size: 2rem;
+  }
+
+  li p {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  li img {
+    width: 80px;
+  }
+}
+#examples h2 {
+  text-align: center;
+}
+#examples ul {
+  display: flex;
+  justify-content: center; /* căn giữa theo chiều ngang */
+  gap: 16px; /* khoảng cách giữa các nút */
+  padding: 0;
+}
+#examples ul li {
+  list-style: none;
+}
+#examples button {
+  background: rgba(30, 0, 60, 0.9);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#tab-content {
+  padding: 1rem;
+  border-radius: 6px;
+  background: rgba(30, 0, 60, 0.9); /* giống card */
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.2); /* glow tím */
+  margin-top: 20px;
+}
+
+#tab-content h3 {
+  margin: 0;
+}
+
+#tab-content code {
+  font-size: 1rem;
+}
+#examples menu {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 0;
+  margin-top: 20px;
+  list-style: none;
+  padding-left: 0;
+}
+#examples button {
+  background: rgba(30, 0, 60, 0.9);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#examples button:hover {
+  background: #7b2ff7;
+}
+button:focus {
+  outline: none;
+  box-shadow: 0 0 10px #7b2ff7;
+}
